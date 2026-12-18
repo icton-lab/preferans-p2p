@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICTON Preferans P2P Game Test</title>
+<style>body{color:#f7f7e9;background:#143e30;max-width:720px;margin:35px auto;padding:0 15px;font:16px system-ui,sans-serif}input,button{font:inherit;border:1px solid #a4bbae;border-radius:5px;margin:4px;padding:9px}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}section{border:1px solid #58816e;border-radius:9px;margin:12px 0;padding:12px}#hand,#moves{flex-wrap:wrap;gap:5px;display:flex}.card{color:#16241d;text-align:center;background:#fffdf4;border-radius:5px;min-width:35px;padding:12px;font-weight:700}.red{color:#b52030}#status,#error{white-space:pre-wrap}#error{color:#ffc8bd}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+  <script type="module" crossorigin src="./assets/index-DhNoJj4B.js"></script>
+</head>
+<body>
+<h1>ICTON Preferans P2P</h1>
+<section>
+<label>Room code <input id="code" placeholder="Enter or create code" autocomplete="off"></label>
+<button id="create">Create table</button>
+<button id="join">Join table</button>
+<div id="status">Not connected</div>
+<div id="error" role="alert"></div>
+<button id="start" hidden disabled>Start game</button>
+</section>
+<section id="table" hidden>
+<h2 id="player"></h2>
+<p id="info"></p>
+<div id="counts"></div>
+<p>Your hand</p>
+<div id="hand"></div>
+<div id="moves"></div>
+<button id="pass" hidden>Pass</button>
+<button id="next" hidden>Next round</button>
+<pre id="trick"></pre>
+</section>
+</body>
+</html>
