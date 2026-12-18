@@ -4,13 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ICTON Preferans P2P Game Test</title>
-<style>body{color:#f7f7e9;background:#143e30;max-width:720px;margin:35px auto;padding:0 15px;font:16px system-ui,sans-serif}input,button{font:inherit;border:1px solid #a4bbae;border-radius:5px;margin:4px;padding:9px}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}section{border:1px solid #58816e;border-radius:9px;margin:12px 0;padding:12px}#hand,#moves{flex-wrap:wrap;gap:5px;display:flex}.card{color:#16241d;text-align:center;background:#fffdf4;border-radius:5px;min-width:35px;padding:12px;font-weight:700}.red{color:#b52030}#status,#error{white-space:pre-wrap}#error{color:#ffc8bd}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
-  <script type="module" crossorigin src="./assets/index-DhNoJj4B.js"></script>
+<style>body{color:#f7f7e9;background:#143e30;max-width:720px;margin:35px auto;padding:0 15px;font:16px system-ui,sans-serif}input,button{font:inherit;border:1px solid #a4bbae;border-radius:5px;margin:4px;padding:9px}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}section{border:1px solid #58816e;border-radius:9px;margin:12px 0;padding:12px}#hand,#moves{flex-wrap:wrap;gap:5px;display:flex}.card{color:#16241d;text-align:center;background:#fffdf4;border-radius:5px;min-width:35px;padding:12px;font-weight:700}.red{color:#b52030}#status,#error{white-space:pre-wrap}#error{color:#ffc8bd}pre{white-space:pre-wrap;overflow-wrap:anywhere}details{margin:10px 0}summary{cursor:pointer}textarea{box-sizing:border-box;resize:vertical;border-radius:5px;width:100%;min-height:85px;padding:8px;font:14px monospace}</style>
+  <script type="module" crossorigin src="./assets/index-BIB7qJII.js"></script>
 </head>
 <body>
 <h1>ICTON Preferans P2P</h1>
 <section>
 <label>Room code <input id="code" placeholder="Enter or create code" autocomplete="off"></label>
+<details id="network">
+<summary>Network settings (TURN)</summary>
+<label for="ice">ICE Servers JSON (optional, private)</label>
+<textarea id="ice" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Paste the ICE Servers array from Metered"></textarea>
+<p>Enter the same private configuration on each device before joining. It is not saved by this page.</p>
+</details>
 <button id="create">Create table</button>
 <button id="join">Join table</button>
 <div id="status">Not connected</div>
